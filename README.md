@@ -1,17 +1,16 @@
-# Hi 👋, I'm Houndbr
+## Houndbr · Switch homebrew ports
 
-🎮 I make homebrew ports for the Nintendo Switch in my free time.
+Xbox 360 and GameCube games brought to the Nintendo Switch, built and tested on real hardware in my spare time.
 
-✅ **Released**
-- X-Men Origins: Wolverine → [XMOW-nx](https://github.com/ramonDias07/XMOW-nx)
-- Dragon Ball Z: Budokai 3 HD → [Budokai3-nx](https://github.com/ramonDias07/Budokai3-nx)
-- Lost Planet 3 → [LP3-nx](https://github.com/ramonDias07/LP3-nx) · [v0.3 release](https://github.com/ramonDias07/LP3-nx/releases/tag/v0.3)
+| Game | Repo | Status |
+|---|---|---|
+| X-Men Origins: Wolverine | [XMOW-nx](https://github.com/ramonDias07/XMOW-nx) | ✅ Released |
+| Dragon Ball Z: Budokai 3 HD | [Budokai3-nx](https://github.com/ramonDias07/Budokai3-nx) | ✅ Released |
+| Lost Planet 3 | [LP3-nx](https://github.com/ramonDias07/LP3-nx) | ✅ [v0.3](https://github.com/ramonDias07/LP3-nx/releases/tag/v0.3), online multiplayer |
+| Metal Gear Solid: The Twin Snakes | [MGSTTS-nx](https://github.com/ramonDias07/MGSTTS-nx) | 🛠️ Work in progress |
 
-🛠️ **In progress**
-- Metal Gear Solid: The Twin Snakes → [MGSTTS-nx](https://github.com/ramonDias07/MGSTTS-nx)
+🧩 Most of this stands on the work of people like **ChanseyIsTheBest** and **StevensND**; each repo lists its full credits.
 
-🧵 You can also find me on [GBAtemp as **Houndbr**](https://gbatemp.net/members/houndbr.820720/).
-
-### Support me
+💬 News, bug reports and progress posts: [Houndbr on GBAtemp](https://gbatemp.net/members/houndbr.820720/)
 
 <a href="https://ko-fi.com/houndbrramon"><img src="https://storage.ko-fi.com/cdn/kofi2.png?v=3" width="150" alt="Support me on Ko-fi"/></a>
