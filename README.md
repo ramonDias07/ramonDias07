@@ -7,6 +7,7 @@ Xbox 360 and GameCube games brought to the Nintendo Switch, built and tested on 
 | X-Men Origins: Wolverine | [XMOW-nx](https://github.com/ramonDias07/XMOW-nx) | ✅ Released |
 | Dragon Ball Z: Budokai 3 HD | [Budokai3-nx](https://github.com/ramonDias07/Budokai3-nx) | ✅ Released |
 | Lost Planet 3 | [LP3-nx](https://github.com/ramonDias07/LP3-nx) | ✅ [v0.4](https://github.com/ramonDias07/LP3-nx/releases/tag/v0.4), online multiplayer, Chinese |
+| Dead Island | [DI-nx](https://github.com/ramonDias07/DI-nx) | ✅ [v1.0.0](https://github.com/ramonDias07/DI-nx/releases/tag/v1.0.0) |
 | Metal Gear Solid: The Twin Snakes | [MGSTTS-nx](https://github.com/ramonDias07/MGSTTS-nx) | 🛠️ Work in progress |
 
 🧩 Most of this stands on the work of people like **ChanseyIsTheBest** and **StevensND**; each repo lists its full credits.
